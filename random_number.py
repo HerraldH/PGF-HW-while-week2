@@ -1,4 +1,4 @@
-# In deze opdracht ga je een script schrijven waarbij de gebruikter een geheim getal moet raden.
+# In deze opdracht ga je een script schrijven waarbij de gebruiker een geheim getal moet raden.
 #
 # Stappenplan:
 #
@@ -11,4 +11,20 @@
 # BONUS: Gebruik `import random` en `random.randomInt(1, 10)` om je geheime getal mee te maken
 # en deze zo ook voor jezelf geheim te houden.
 
+import random
 
+random_number = random.randint(1, 10)
+guessed_number = False
+
+while guessed_number == False:
+    print("Guess the random number between 1 and 10.")
+    user_guess = float(input(" > "))
+    if user_guess == random_number:
+        print("Congratulations, you've guessed the number!!")
+        guessed_number = True
+    elif user_guess < random_number:
+        print("Incorrect, the number is higher.")
+    elif user_guess > random_number:
+        print("Incorrect, the number is lower.")
+    else:
+        print("Error")

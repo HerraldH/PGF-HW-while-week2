@@ -19,8 +19,33 @@
 # Bonus: Breid het programma uit, zodat het ook briefgeld en euro munten kan teruggeven.
 
 # De beschikbare muntwaarden
-vijftig_cent = 50
-twintig_cent = 20
-tien_cent = 10
-vijf_cent = 5
-een_cent = 1
+five_hundred_euro = 500
+two_hundred_euro = 200
+one_hundred_euro = 100
+fifty_euro = 50
+twenty_euro = 20
+ten_euro = 10
+five_euro = 5
+two_euro = 2
+one_euro = 1
+fifty_cents = 0.5
+twenty_cents = 0.2
+ten_cents = 0.1
+five_cents = 0.05
+two_cents = 0.02
+one_cent = 0.01
+
+exit_program = False
+
+print("Please fill in the given amount of money.")
+money_given = input("€")
+money_given = float(money_given)
+while money_given != 0:
+    if money_given < 0:
+        break
+    elif money_given > five_hundred_euro:
+        money_given - five_hundred_euro
+        
+    elif money_given > two_hundred_euro:
+        money_given - two_hundred_euro
+
